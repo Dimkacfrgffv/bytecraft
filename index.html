@@ -1,0 +1,241 @@
+<!-- Виконав: Лавренець Д.В., гр. ПІ-251, дата виконання: 11.12.2026 -->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ByteCraft — Магазин комп'ютерної техніки та збірка ПК</title>
+    <meta name="description" content="ByteCraft — інтернет-магазин комп'ютерної техніки, комплектуючих та професійної збірки і ремонту ПК під ключ з гарантією 24 місяці.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="alternate icon" href="favicon.ico">
+
+    <!-- Open Graph для соцмереж та месенджерів -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dimkacfrgffv.github.io/bytecraft/">
+    <meta property="og:title" content="ByteCraft — Магазин комп'ютерної техніки та збірка ПК">
+    <meta property="og:description" content="Підбираємо комплектуючі, збираємо системні блоки та обслуговуємо техніку будь-якої складності.">
+    <meta property="og:image" content="https://dimkacfrgffv.github.io/bytecraft/images/pc-gaming.jpg">
+
+    <!-- Шрифти зі специфікації -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@600;700&display=swap">
+
+    <!-- Стилі фреймворка Bootstrap 5 (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <!-- Власні стилі після фреймворка -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Панель навігації зі згортанням меню -->
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg bg-white border-bottom">
+            <div class="container">
+                <a class="navbar-brand logo" href="index.html">ByteCraft</a>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menu"
+                        aria-controls="menu" aria-expanded="false"
+                        aria-label="Відкрити меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#about">Про нас</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#catalog">Каталог</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#delivery">Доставка</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacts">Контакти</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Банер -->
+        <section class="container py-5 my-lg-4" id="hero">
+            <p class="text-uppercase fw-semibold small text-primary mb-2 hero-eyebrow">Комп'ютерна техніка</p>
+            <h1 class="display-5 mb-3">Збірка та ремонт ПК під ключ</h1>
+            <p class="lead text-body-secondary mb-4 col-lg-6">Підбираємо комплектуючі, збираємо системні блоки та обслуговуємо техніку будь-якої складності.</p>
+            <a class="btn btn-primary btn-lg rounded-pill px-4" href="#catalog">Переглянути послуги</a>
+        </section>
+
+        <!-- Каталог на сітці фреймворка -->
+        <section class="container py-5" id="catalog">
+            <h2 class="mb-4">Наш каталог</h2>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <img src="images/pc-gaming.jpg" class="card-img-top" alt="Потужний ігровий комп'ютер з підсвіткою">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5">Ігровий ПК "CyberBuild"</h3>
+                            <p class="card-text text-body-secondary">Оптимальне рішення для сучасних ігор на високих налаштуваннях графіки.</p>
+                            <span class="fs-5 fw-semibold text-primary mb-3">45 000 грн</span>
+                            <a href="#order" class="btn btn-primary mt-auto">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <img src="images/pc-office.jpg" class="card-img-top" alt="Офісний комп'ютер з монітором і клавіатурою на робочому столі">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5">Офісний ПК "WorkStation"</h3>
+                            <p class="card-text text-body-secondary">Надійний і тихий комп'ютер для роботи з документами та базами даних.</p>
+                            <span class="fs-5 fw-semibold text-primary mb-3">15 500 грн</span>
+                            <a href="#order" class="btn btn-primary mt-auto">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <img src="images/gpu.jpg" class="card-img-top" alt="Відеокарта з трьома вентиляторами охолодження">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5">Відеокарта RTX 4060</h3>
+                            <p class="card-text text-body-secondary">Сучасна відеокарта для геймінгу та роботи з 3D-графікою.</p>
+                            <span class="fs-5 fw-semibold text-primary mb-3">13 800 грн</span>
+                            <a href="#order" class="btn btn-primary mt-auto">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <img src="images/monitor.jpg" class="card-img-top" alt="Монітор на робочому столі">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5">Монітор 27" QHD 165 Гц</h3>
+                            <p class="card-text text-body-secondary">IPS-матриця з високою частотою оновлення, точною передачею кольору та регулюванням підставки за висотою — підходить і для ігор, і для роботи з графікою.</p>
+                            <span class="fs-5 fw-semibold text-primary mb-3">11 200 грн</span>
+                            <a href="#order" class="btn btn-primary mt-auto">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <img src="images/keyboard.jpg" class="card-img-top" alt="Механічна клавіатура з підсвіткою">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5">Механічна клавіатура</h3>
+                            <p class="card-text text-body-secondary">Тактильні перемикачі та RGB-підсвітка.</p>
+                            <span class="fs-5 fw-semibold text-primary mb-3">2 900 грн</span>
+                            <a href="#order" class="btn btn-primary mt-auto">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <img src="images/ssd.jpg" class="card-img-top" alt="Твердотільний накопичувач формату M.2 NVMe">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5">SSD M.2 NVMe 1 ТБ</h3>
+                            <p class="card-text text-body-secondary">Швидкий накопичувач для системи та ігор: завантаження Windows за кілька секунд.</p>
+                            <span class="fs-5 fw-semibold text-primary mb-3">3 100 грн</span>
+                            <a href="#order" class="btn btn-primary mt-auto">Купити</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Таблиця умов доставки -->
+        <section class="container py-5" id="delivery">
+            <h2 class="mb-4">Умови доставки</h2>
+            <div class="table-responsive">
+                <table class="table table-hover align-middle bg-white border">
+                    <thead>
+                        <tr>
+                            <th scope="col">Спосіб отримання</th>
+                            <th scope="col">Термін</th>
+                            <th scope="col">Вартість</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Самовивіз з магазину</td>
+                            <td>Сьогодні</td>
+                            <td>Безкоштовно</td>
+                        </tr>
+                        <tr>
+                            <td>Кур'єром по місту</td>
+                            <td>До 2 годин</td>
+                            <td>150 грн</td>
+                        </tr>
+                        <tr>
+                            <td>Нова Пошта (по Україні)</td>
+                            <td>1-3 дні</td>
+                            <td>За тарифами перевізника</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Форма замовлення на класах фреймворка -->
+        <section class="container py-5" id="order">
+            <h2 class="mb-4">Замовлення</h2>
+            <form class="row g-3" action="#" method="post">
+                <div class="col-md-4">
+                    <label for="name" class="form-label">Ваше ім'я</label>
+                    <input type="text" class="form-control" id="name" name="name" placeholder="Ім'я" required>
+                </div>
+
+                <div class="col-md-4">
+                    <label for="phone" class="form-label">Телефон</label>
+                    <input type="tel" class="form-control" id="phone" name="phone" placeholder="+380 XX XXX XX XX" required>
+                </div>
+
+                <div class="col-md-4">
+                    <label for="delivery_method" class="form-label">Спосіб отримання</label>
+                    <select class="form-select" id="delivery_method" name="delivery_method">
+                        <option value="pickup">Самовивіз</option>
+                        <option value="courier">Кур'єр</option>
+                        <option value="post">Нова Пошта</option>
+                    </select>
+                </div>
+
+                <div class="col-12">
+                    <label for="comment" class="form-label">Коментар до замовлення</label>
+                    <textarea class="form-control" id="comment" name="comment" rows="4" placeholder="Ваші побажання щодо збірки або доставки..."></textarea>
+                </div>
+
+                <div class="col-12">
+                    <button type="submit" class="btn btn-primary btn-lg rounded-pill px-4">Оформити замовлення</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Підвал на сітці -->
+    <footer class="bg-dark text-white-50 pt-5 pb-3 mt-5 site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-6" id="about">
+                    <h3 class="h5 text-white">ByteCraft</h3>
+                    <p>Збираємо, ремонтуємо та модернізуємо комп'ютери з 2019 року. Гарантія на кожну збірку — 24 місяці.</p>
+                </div>
+                <div class="col-12 col-md-3" id="contacts">
+                    <h3 class="h5 text-white">Контакти</h3>
+                    <p>м. Київ, вул. Хрещатик, 1<br>
+                       <a class="link-light" href="tel:+380441234567">+380 44 123 45 67</a><br>
+                       <a class="link-light" href="mailto:info@bytecraft.ua">info@bytecraft.ua</a></p>
+                </div>
+                <div class="col-12 col-md-3">
+                    <h3 class="h5 text-white">Графік роботи</h3>
+                    <p>Пн–Пт: 09:00–20:00<br>Сб: 10:00–18:00<br>Нд: вихідний</p>
+                </div>
+            </div>
+            <p class="border-top border-secondary pt-3 mt-4 mb-0 small">ByteCraft, 2026. Фото: <a class="link-light" href="https://commons.wikimedia.org">Wikimedia Commons</a> — Benlisquare, Oliver Propst, PantheraLeo1359531, Shixart1985, SolarMainframe, D-Kuru (CC BY / CC BY-SA).</p>
+        </div>
+    </footer>
+
+    <!-- Скрипти фреймворка перед закриттям body -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
