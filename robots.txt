@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dimkacfrgffv.github.io/bytecraft/sitemap.xml
