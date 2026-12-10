@@ -1,0 +1,87 @@
+/* ByteCraft на Bootstrap 5 — налаштування під дизайн-специфікацію (ЛР1).
+   Підключається після bootstrap.min.css. Виконав: Лавренець Д.В., гр. ПІ-251 */
+
+:root {
+    --bs-body-color: #0F172A;
+    --bs-body-bg: #FAFAFA;
+    --bs-body-font-family: 'Inter', sans-serif;
+    --bs-primary: #4F46E5;
+    --bs-primary-rgb: 79, 70, 229;
+    --bs-secondary-color: #64748B;
+    --bs-secondary-color-rgb: 100, 116, 139;
+    --bs-border-color: #E2E8F0;
+    --bs-border-radius: 16px;
+    --bs-link-color: #4F46E5;
+    --bs-link-color-rgb: 79, 70, 229;
+    --bs-link-hover-color: #4338CA;
+    --bs-link-hover-color-rgb: 67, 56, 202;
+}
+
+/* кнопки в акцентному кольорі специфікації */
+.btn-primary {
+    --bs-btn-bg: #4F46E5;
+    --bs-btn-border-color: #4F46E5;
+    --bs-btn-hover-bg: #4338CA;
+    --bs-btn-hover-border-color: #4338CA;
+    --bs-btn-active-bg: #3730A3;
+    --bs-btn-active-border-color: #3730A3;
+    --bs-btn-focus-shadow-rgb: 79, 70, 229;
+    --bs-btn-font-weight: 600;
+    transition: background-color .25s ease-out, transform .25s ease-out;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+}
+
+/* фокус полів форми в акцентному кольорі */
+.form-control:focus,
+.form-select:focus {
+    border-color: #818CF8;
+    box-shadow: 0 0 0 .25rem rgba(79, 70, 229, .25);
+}
+
+/* заголовки — гарнітура Lora */
+h1, h2, h3, .logo {
+    font-family: 'Lora', serif;
+    font-weight: 600;
+}
+
+.logo {
+    font-weight: 700;
+}
+
+.hero-eyebrow {
+    letter-spacing: .15em;
+}
+
+/* пункти меню */
+.navbar .nav-link {
+    color: #64748B;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus-visible {
+    color: #4F46E5;
+}
+
+/* підйом картки при наведенні */
+.card {
+    transition: transform .25s ease-out, box-shadow .25s ease-out;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, .12) !important;
+}
+
+/* підвал у кольорі тексту специфікації */
+.site-footer {
+    background-color: #0F172A !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition-duration: .01ms !important;
+    }
+}
